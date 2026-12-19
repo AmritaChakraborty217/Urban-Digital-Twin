@@ -1,0 +1,4 @@
+model,validation_accuracy_percent,validation_loss,status,notes
+EfficientNetB0 baseline,93.75,0.2075,confirmed,Earlier recorded baseline result
+EfficientNetB0 + data augmentation,94.55,0.1707,confirmed,Recorded validation result
+EfficientNetB0 + data augmentation + CBAM,,,trained_metrics_not_available,"Model training was performed, but final comparable metrics/model weights are not currently in the available files. Re-run notebook to regenerate."
