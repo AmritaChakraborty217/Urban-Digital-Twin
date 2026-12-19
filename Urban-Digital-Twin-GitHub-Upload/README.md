@@ -6,7 +6,7 @@ A B.Tech final-year project exploring deep learning and data analytics for urban
 - Amrita Chakraborty
 - Siddhartha Ghosal
 - Pritam Mondal
-- Manoranjan Pakira
+- Manoranjan Pakhira
 
 ## Repository structure
 ```text
